@@ -1,4 +1,4 @@
-import type { CandidateScore, PlayerProfile } from "@/types/game";
+import type { CandidateScore, PlayerProfile } from "../types/game.js";
 
 export const getRankedCandidates = (
   probabilities: Record<string, number>,

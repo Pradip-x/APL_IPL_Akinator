@@ -1,4 +1,4 @@
-import { FINAL_CONFIDENCE_THRESHOLD, MAX_QUESTIONS, STRONG_LEAD_MARGIN } from "@/constants/game";
+import { FINAL_CONFIDENCE_THRESHOLD, MAX_QUESTIONS, STRONG_LEAD_MARGIN } from "../constants/game.js";
 
 export const shouldFinalizeGuess = (
   turn: number,

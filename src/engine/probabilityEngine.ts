@@ -1,7 +1,7 @@
-import { MIN_PROBABILITY_FLOOR } from "@/constants/game";
-import { clamp, normalizeDistribution } from "@/lib/math";
-import type { PlayerProfile, QuestionDefinition, SessionState, SupportedAnswer } from "@/types/game";
-import { evaluateQuestionCompatibility } from "@/engine/questionEvaluator";
+import { MIN_PROBABILITY_FLOOR } from "../constants/game.js";
+import { clamp, normalizeDistribution } from "../lib/math.js";
+import type { PlayerProfile, QuestionDefinition, SessionState, SupportedAnswer } from "../types/game.js";
+import { evaluateQuestionCompatibility } from "../engine/questionEvaluator.js";
 
 const answerDirectionMap: Record<SupportedAnswer, number> = {
   yes: 1,

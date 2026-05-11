@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { players } from "@/data/playerLoader";
-import { buildInitialProbabilityMap } from "@/engine/probabilityEngine";
-import { selectBestQuestion } from "@/engine/sessionSelector";
+import { players } from "../data/playerLoader.js";
+import { buildInitialProbabilityMap } from "../engine/probabilityEngine.js";
+import { selectBestQuestion } from "../engine/sessionSelector.js";
 
 describe("sessionSelector", () => {
   it("never returns an already asked question", () => {

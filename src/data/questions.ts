@@ -1,5 +1,5 @@
-import { MODERN_TEAM_CODES, IPL_TEAMS } from "@/constants/teams";
-import type { QuestionDefinition } from "@/types/game";
+import { MODERN_TEAM_CODES, IPL_TEAMS } from "../constants/teams.js";
+import type { QuestionDefinition } from "../types/game.js";
 
 const makeQuestion = (
   id: number,

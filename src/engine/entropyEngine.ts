@@ -1,6 +1,6 @@
-import type { PlayerProfile, QuestionDefinition, SupportedAnswer } from "@/types/game";
-import { evaluateQuestionCompatibility } from "@/engine/questionEvaluator";
-import { normalizeDistribution, shannonEntropy } from "@/lib/math";
+import type { PlayerProfile, QuestionDefinition, SupportedAnswer } from "../types/game.js";
+import { evaluateQuestionCompatibility } from "../engine/questionEvaluator.js";
+import { normalizeDistribution, shannonEntropy } from "../lib/math.js";
 
 const SUPPORTED_ANSWERS: SupportedAnswer[] = ["yes", "no", "maybe", "dont_know"];
 

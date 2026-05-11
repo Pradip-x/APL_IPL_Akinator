@@ -1,4 +1,4 @@
-import type { SupportedAnswer } from "@/types/game";
+import type { SupportedAnswer } from "../types/game.js";
 
 export const MAX_QUESTIONS = 12;
 export const FINAL_CONFIDENCE_THRESHOLD = 0.62;

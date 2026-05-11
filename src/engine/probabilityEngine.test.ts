@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { players } from "@/data/playerLoader";
-import { getQuestionByKey } from "@/engine/sessionSelector";
-import { buildInitialProbabilityMap, updateProbabilitiesForAnswer } from "@/engine/probabilityEngine";
+import { players } from "../data/playerLoader.js";
+import { getQuestionByKey } from "../engine/sessionSelector.js";
+import { buildInitialProbabilityMap, updateProbabilitiesForAnswer } from "../engine/probabilityEngine.js";
 
 describe("probabilityEngine", () => {
   it("boosts overseas players after a yes answer to the overseas question", () => {

@@ -1,4 +1,4 @@
-import type { FinalGuess, PlayerProfile, QuestionDefinition, SessionState } from "@/types/game";
+import type { FinalGuess, PlayerProfile, QuestionDefinition, SessionState } from "../types/game.js";
 
 const describePlayerCore = (player: PlayerProfile): string => {
   const fragments = [

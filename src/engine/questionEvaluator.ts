@@ -1,4 +1,4 @@
-import type { PlayerProfile, QuestionDefinition } from "@/types/game";
+import type { PlayerProfile, QuestionDefinition } from "../types/game.js";
 
 const includesNormalized = (value: string, expected: string): boolean =>
   value.toLowerCase().includes(expected.toLowerCase());

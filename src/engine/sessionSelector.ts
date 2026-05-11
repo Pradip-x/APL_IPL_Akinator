@@ -1,8 +1,8 @@
-import { ANALYTICS_LOOKBACK } from "@/constants/game";
-import { questionBank } from "@/data/questions";
-import { computeInformationGain } from "@/engine/entropyEngine";
-import { seededUnit } from "@/lib/random";
-import type { PlayerProfile, QuestionDefinition } from "@/types/game";
+import { ANALYTICS_LOOKBACK } from "../constants/game.js";
+import { questionBank } from "../data/questions.js";
+import { computeInformationGain } from "../engine/entropyEngine.js";
+import { seededUnit } from "../lib/random.js";
+import type { PlayerProfile, QuestionDefinition } from "../types/game.js";
 
 interface SelectionInput {
   askedQuestionKeys: string[];
