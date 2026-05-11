@@ -1,5 +1,5 @@
-import { hasGeminiConfig, serverEnv } from "@/server/lib/env";
-import type { CandidateScore, FinalGuess, QuestionDefinition } from "@/types/game";
+import { hasGeminiConfig, serverEnv } from "../lib/env";
+import type { CandidateScore, FinalGuess, QuestionDefinition } from "../../types/game";
 
 const GEMINI_ENDPOINT =
   "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent";

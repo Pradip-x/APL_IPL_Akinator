@@ -1,6 +1,6 @@
-import { questionBank } from "@/data/questions";
-import { players } from "@/data/playerLoader";
-import { getSupabaseAdmin } from "@/server/lib/supabaseAdmin";
+import { questionBank } from "../../data/questions";
+import { players } from "../../data/playerLoader";
+import { getSupabaseAdmin } from "../lib/supabaseAdmin";
 import type {
   AnalyticsMetric,
   FeedbackRecord,
