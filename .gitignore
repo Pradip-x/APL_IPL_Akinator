@@ -1,0 +1,12 @@
+node_modules
+dist
+.vercel
+.next
+coverage
+*.log
+.DS_Store
+.env
+.vercel
+supabase/.temp
+supabase/.env
+
