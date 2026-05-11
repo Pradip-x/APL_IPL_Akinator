@@ -1,4 +1,4 @@
-import rawPlayers from "../data/players.json";
+import rawPlayers from "../data/players.json" with { type: "json" };
 import type { PlayerProfile, PlayerTrait, RawPlayerRecord } from "../types/game.js";
 
 const PLAYER_TRAITS: PlayerTrait[] = [
