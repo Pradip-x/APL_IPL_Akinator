@@ -1,7 +1,7 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import { z } from "zod";
-import { withMethod, sendError } from "@/server/lib/api";
-import { submitFeedback } from "@/server/services/gameService";
+import { withMethod, sendError } from "../../src/server/lib/api";
+import { submitFeedback } from "../../src/server/services/gameService";
 
 const feedbackSchema = z.object({
   sessionId: z.string().uuid(),
@@ -21,4 +21,3 @@ export default withMethod("POST", async (request: NextApiRequest, response: Next
   const payload = await submitFeedback(result.data);
   response.status(200).json(payload);
 });
-

@@ -1,7 +1,7 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import { z } from "zod";
-import { withMethod, sendError } from "@/server/lib/api";
-import { getSessionCandidates } from "@/server/services/gameService";
+import { withMethod, sendError } from "../../src/server/lib/api";
+import { getSessionCandidates } from "../../src/server/services/gameService";
 
 const schema = z.object({
   sessionId: z.string().uuid()
@@ -17,4 +17,3 @@ export default withMethod("GET", async (request: NextApiRequest, response: NextA
   const payload = await getSessionCandidates(result.data.sessionId);
   response.status(200).json(payload);
 });
-

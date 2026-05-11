@@ -1,7 +1,7 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import { z } from "zod";
-import { withMethod, sendError } from "@/server/lib/api";
-import { submitAnswer } from "@/server/services/gameService";
+import { withMethod, sendError } from "../../src/server/lib/api";
+import { submitAnswer } from "../../src/server/services/gameService";
 
 const answerSchema = z.object({
   sessionId: z.string().uuid(),
@@ -20,4 +20,3 @@ const handler = withMethod("POST", async (request: NextApiRequest, response: Nex
 });
 
 export default handler;
-
