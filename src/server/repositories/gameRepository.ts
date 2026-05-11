@@ -8,7 +8,7 @@ import type {
   QuestionDefinition,
   SessionRecord,
   PlayerProfile
-} from "@/types/game";
+} from "../../types/game";
 
 export interface GameRepository {
   ensureSeeded(): Promise<void>;
