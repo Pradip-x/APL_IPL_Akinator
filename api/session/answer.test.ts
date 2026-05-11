@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { NextApiRequest, NextApiResponse } from "next";
-import handler from "./answer";
+import handler from "./answer.js";
 
 const createResponse = () => {
   let statusCode = 200;

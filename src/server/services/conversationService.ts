@@ -1,4 +1,4 @@
-import { hasGeminiConfig, serverEnv } from "../lib/env";
+import { hasGeminiConfig, serverEnv } from "../lib/env.js";
 import type { CandidateScore, FinalGuess, QuestionDefinition } from "../../types/game.js";
 
 const GEMINI_ENDPOINT =
