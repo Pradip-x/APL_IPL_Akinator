@@ -1,7 +1,7 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import { z } from "zod";
-import { withMethod, sendError } from "../../src/server/lib/api";
-import { getCurrentQuestion } from "../../src/server/services/gameService";
+import { withMethod, sendError } from "../../src/server/lib/api.js";
+import { getCurrentQuestion } from "../../src/server/services/gameService.js";
 
 const schema = z.object({
   sessionId: z.string().uuid()

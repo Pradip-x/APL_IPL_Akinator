@@ -1,14 +1,14 @@
-import { MAX_QUESTIONS } from "../../constants/game";
-import { questionBank } from "../../data/questions";
-import { playerIndex } from "../../data/playerLoader";
-import { buildFinalGuess } from "../../engine/reasoning";
-import { shouldFinalizeGuess } from "../../engine/finalizer";
-import { buildInitialProbabilityMap, updateProbabilitiesForAnswer } from "../../engine/probabilityEngine";
-import { getConfidence, getRankedCandidates } from "../../engine/ranking";
-import { getQuestionByKey, selectBestQuestion } from "../../engine/sessionSelector";
-import { createSeed } from "../../lib/random";
-import { getGameRepository } from "../repositories/gameRepository";
-import { buildFinalNarration, buildQuestionPrompt } from "./conversationService";
+import { MAX_QUESTIONS } from "../../constants/game.js";
+import { questionBank } from "../../data/questions.js";
+import { playerIndex } from "../../data/playerLoader.js";
+import { buildFinalGuess } from "../../engine/reasoning.js";
+import { shouldFinalizeGuess } from "../../engine/finalizer.js";
+import { buildInitialProbabilityMap, updateProbabilitiesForAnswer } from "../../engine/probabilityEngine.js";
+import { getConfidence, getRankedCandidates } from "../../engine/ranking.js";
+import { getQuestionByKey, selectBestQuestion } from "../../engine/sessionSelector.js";
+import { createSeed } from "../../lib/random.js";
+import { getGameRepository } from "../repositories/gameRepository.js";
+import { buildFinalNarration, buildQuestionPrompt } from "./conversationService.js";
 import type {
   FeedbackPayload,
   FeedbackRecord,
@@ -19,7 +19,7 @@ import type {
   SupportedAnswer,
   TopCandidatesResponse,
   AnalyticsSummaryResponse
-} from "../../types/game";
+} from "../../types/game.js";
 
 const questionLookup = questionBank.reduce<Record<string, (typeof questionBank)[number]>>((lookup, question) => {
   lookup[question.key] = question;

@@ -1,6 +1,6 @@
-import { questionBank } from "../../data/questions";
-import { players } from "../../data/playerLoader";
-import { getSupabaseAdmin } from "../lib/supabaseAdmin";
+import { questionBank } from "../../data/questions.js";
+import { players } from "../../data/playerLoader.js";
+import { getSupabaseAdmin } from "../lib/supabaseAdmin.js";
 import type {
   AnalyticsMetric,
   FeedbackRecord,
@@ -8,7 +8,7 @@ import type {
   QuestionDefinition,
   SessionRecord,
   PlayerProfile
-} from "../../types/game";
+} from "../../types/game.js";
 
 export interface GameRepository {
   ensureSeeded(): Promise<void>;
